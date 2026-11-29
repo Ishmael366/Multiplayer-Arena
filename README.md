@@ -2,10 +2,15 @@
 
 Offline FPS training preview with arena movement, jetpack, weapons and respawning targets. Online matchmaking is unavailable.
 
-## Build and run
+## Download and open locally
 
-Open the project in Unity using the editor version in `ProjectSettings/ProjectVersion.txt`. Install the project packages, then use its scenes and Build Settings.
+1. Choose **Code → Download ZIP**, then extract the archive, or clone this repository.
+2. Install Unity **5.4.1f1**.
+3. In Unity Hub, choose Add/Open and select **`MultiplayerFPS`**. Open **`Assets/MainLevel01.unity`** within that project and use Play to test the included scene.
+4. Use File → Build Settings to choose the target platform and included scenes, then Build.
 
-## Project files
+The original multiplayer project uses legacy networking and may require the original networking packages/server setup. The separate browser preview is offline and does not establish that online matchmaking works.
 
-The actual source files, configuration, and included assets are stored in this repository. Original documentation is retained under `docs/Source-README.md` when supplied. Original license and copyright notices remain with the source.
+## Verification scope
+
+The repository was checked for its editor descriptor/settings and saved scenes. A successful clean editor import, compilation, Play test, and packaged build have not been verified. Original documentation and required license/copyright notices are retained with the source.
